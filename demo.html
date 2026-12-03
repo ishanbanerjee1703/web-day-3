@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* this is where our css goes  */
+        body {background-color: rgb(130, 187, 207)
+        }
+    </style>
+</head>
+<body>
+    <h1> Ishan's Website</h1>
+    <button id="funbutton">DONT PRESS</button>
+
+    <script>
+        // this is where my java script goes
+
+        const pi = 3.14;
+        let name = "Ishan";
+        function exampleFunction() {
+            alert("JavaScript is working!");
+        }
+        const superFunButton = document.getElementById("funbutton");
+        superFunButton.style.backgroundColor = "gold";
+
+        function changePageColour() {
+            document.body.style.backgroundColor = "pink";
+        }
+
+        superFunButton.addEventListener("click", changePageColour)
+
+        const pugPhoto = document.getElementbyId("pugPhoto")
+
+        function playBark() {
+            const backSound = new Audio("sounds/bark.mp3")
+            barkSound.play();
+        }
+
+    </script>
+</body>
+</html>
+

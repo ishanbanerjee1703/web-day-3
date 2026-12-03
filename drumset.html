@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {background-color: rgb(130, 187, 207)
+        }
+
+        img, p {
+            display: inline-block;
+        }
+
+    </style>
+</head>
+<body>
+     <h1> Ishan's HTML Drumset!</h1>
+     <button id="colourbutton">Change Colour</button>
+     <br>
+     <img id="kickphoto" src="images/kick.png">
+     <img id="snarephoto" src="images/snare.png">
+     <img id="tom1photo" src="images/tom1.png">
+     <img id="tom2photo" src="images/tom2.png">
+     <img id="tom3photo" src="images/tom3.png">
+     <img id="tom4photo" src="images/tom4.png">
+     <img id="crashphoto" src="images/crash.png">
+
+     <script>
+        const superFunButton = document.getElementById("colourbutton");
+        superFunButton.style.backgroundColor = "gold";
+
+        function changePageColour() {
+            document.body.style.backgroundColor = "pink"
+        }
+        superFunButton.addEventListener("click", changePageColour)
+
+
+        const kickphoto = document.getElementById("kickphoto");
+
+        function playKick() {
+            const kickSound = new Audio("sound/kick-bass.mp3")
+            kickSound.play();
+        }
+        kickphoto.addEventListener("click", playKick)
+
+        const snarephoto = document.getElementById("snarephoto");
+
+        function playSnare() {
+            const snareSound = new Audio("sound/snare.mp3")
+            snareSound.play();
+        }
+        snarephoto.addEventListener("click", playSnare)
+
+
+        const tom1photo = document.getElementById("tom1photo");
+
+        function playTom1() {
+            const tom1Sound = new Audio("sound/tom-1.mp3")
+            tom1Sound.play();
+        }
+        tom1photo.addEventListener("click", playTom1)
+
+        
+        const tom2photo = document.getElementById("tom2photo");
+
+        function playTom2() {
+            const tom2Sound = new Audio("sound/tom-2.mp3")
+            tom2Sound.play();
+        }
+        tom2photo.addEventListener("click", playTom2)
+
+
+        const tom3photo = document.getElementById("tom3photo");
+
+        function playTom3() {
+            const tom3Sound = new Audio("sound/tom-3.mp3")
+            tom3Sound.play();
+        }
+        tom3photo.addEventListener("click", playTom3)
+
+
+        const tom4photo = document.getElementById("tom4photo");
+
+        function playTom4() {
+            const tom4Sound = new Audio("sound/tom-4.mp3")
+            tom4Sound.play();
+        }
+        tom4photo.addEventListener("click", playTom4)
+
+
+        const crashphoto = document.getElementById("crashphoto");
+
+        function playCrash() {
+            const crashSound = new Audio("sound/crash.mp3")
+            crashSound.play();
+        }
+        crashphoto.addEventListener("click", playCrash)
+
+        
+     </script>
+    
+
+
+
+</body>
+</html>
